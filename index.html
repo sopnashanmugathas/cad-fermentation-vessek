@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fermentation Vessel CAD – Autodesk Inventor</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --fg: #111;
+      --muted: #555;
+      --card: #fff;
+      --accent: #0f172a;
+      --btn: #111;
+      --border: #e5e7eb;
+      --radius: 12px;
+      --shadow: 0 1px 3px rgba(0,0,0,.06);
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0; background: var(--bg); color: var(--fg);
+    }
+    header {
+      background: var(--accent); color: #fff; text-align: center;
+      padding: 48px 20px;
+    }
+    header h1 { margin: 0 0 8px; font-size: 28px; }
+    header p { margin: 0; max-width: 800px; margin-inline: auto; opacity: .9; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 24px 20px; }
+    .card {
+      background: var(--card); border-radius: var(--radius); padding: 20px; margin: 16px 0; box-shadow: var(--shadow);
+    }
+    .links { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-block; background: var(--btn); color: #fff; padding: 10px 14px; border-radius: 10px; text-decoration: none;
+    }
+    .grid {
+      display: grid; gap: 12px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    img { width: 100%; border: 1px solid var(--border); border-radius: 8px; }
+    footer { color: var(--muted); text-align: center; padding: 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Fermentation Vessel CAD – Autodesk Inventor</h1>
+    <p>Portfolio showcase of the CAD section I authored: vessel, cooling jacket, impeller/paddle, baffles, sparger, and assembly.</p>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Summary</h2>
+      <ul>
+        <li><strong>Scope:</strong> Fermentation vessel system with jacket, impeller, baffles, sparger, and base.</li>
+        <li><strong>Outputs:</strong> Inventor parts/assembly, sectional and overview renders, mechanical drawing.</li>
+        <li><strong>Viewer-friendly:</strong> PNG previews plus a vector PDF drawing for detailed zoom.</li>
+      </ul>
+      <div class="links">
+        <a class="btn" href="CAD/">📂 CAD files</a>
+        <a class="btn" href="Figures/mechanical_drawing.pdf" target="_blank">📄 Mechanical drawing (PDF)</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Figures</h2>
+      <div class="grid">
+        <img src="Figures/overall.png" alt="Vessel overview render" />
+        <img src="Figures/overallsplit.png" alt="Sectional view showing jacket" />
+        <img src="Figures/impeller.png" alt="Impeller/paddle detail" />
+        <a href="Figures/mechanical_drawing.pdf" target="_blank">
+          <img src="Figures/mechanical_drawing.png" alt="Mechanical drawing (click for PDF)" />
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Sopna Shanmugathas · <a href="LICENSE" style="color:inherit;">License</a>
+  </footer>
+</body>
+</html>
